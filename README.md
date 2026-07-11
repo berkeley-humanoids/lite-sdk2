@@ -2,7 +2,7 @@
 
 Host-side SDK for **Berkeley Humanoid Lite**. It gives a pure-Python (no `rclpy`)
 process on a host machine a publisher/subscriber API onto a robot running the
-[`Humanoid Control`](https://github.com/Berkeley-Humanoids/humanoid_control) control stack, over CycloneDDS.
+[`Humanoid Control`](https://github.com/Berkeley-Humanoids/humanoid_control_ros2) control stack, over CycloneDDS.
 
 ## What it provides
 
